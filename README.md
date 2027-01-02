@@ -15,15 +15,23 @@ I am learning Data Analytics and building practical projects to develop my analy
 
 ## 📊 My Projects
 
-### 1. E-Commerce Sales Analysis
+1. E-Commerce Sales Analysis
+
 Tools: Excel, SQL, Python, Power BI
 
-[View Project](https://github.com/ketan-data-analyst/E-Commerce-Sales-Analysis)
+https://github.com/ketan-data-analyst/E-Commerce-Sales-Analysis
 
-### 2. HR Employee Analytics Dashboard
+2. HR Employee Analytics Dashboard
+
 Tools: Microsoft Excel, PivotTables, Charts, Slicers
 
-[View Project](https://github.com/ketan-data-analyst/HR-Employee-Analytics-Dashboard)
+https://github.com/ketan-data-analyst/HR-Employee-Analytics-Dashboard
+
+3. Customer Churn Analysis
+
+Tools: SQL, Python, Power BI
+
+https://github.com/ketan-data-analyst/Customer-Churn-Analysis
 
 ## 🎯 Career Goal
 
